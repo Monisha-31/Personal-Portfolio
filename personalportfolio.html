@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Monisha J — Full-Stack Developer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="personalportfolio.css">
+</head>
+<body>
+
+  <!-- Editor-style header: traffic-light dots + file-tab navigation -->
+  <header>
+    <nav>
+      <div class="window-controls" aria-hidden="true">
+        <span class="dot dot-red"></span>
+        <span class="dot dot-yellow"></span>
+        <span class="dot dot-green"></span>
+      </div>
+      <div class="logo">monisha<span class="accent">.</span>J</div>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="tab active" data-tab="home">home</a></li>
+        <li><a href="#about" class="tab" data-tab="about">about</a></li>
+        <li><a href="#skills" class="tab" data-tab="skills">skills</a></li>
+        <li><a href="#projects" class="tab" data-tab="projects">projects</a></li>
+        <li><a href="#resume" class="tab" data-tab="resume">resume</a></li>
+        <li><a href="#contact" class="tab" data-tab="contact">contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero: terminal window with typing animation -->
+  <section id="home" class="hero">
+    <div class="terminal reveal">
+      <div class="terminal-bar">
+        <span class="dot dot-red"></span>
+        <span class="dot dot-yellow"></span>
+        <span class="dot dot-green"></span>
+        <span class="terminal-title">terminal</span>
+      </div>
+      <div class="terminal-body">
+        <p class="line"><span class="prompt">&gt;</span> <span id="typed"></span><span class="cursor">&#9608;</span></p>
+        <p class="line muted output-line" id="typedOutput" hidden>
+           <p> <span class="tok-key">"name"</span>: <span class="tok-str">"Monisha.J"</span></p>   
+          <p><span class="tok-key">"department"</span>: <span class="tok-str">"Artificial intelligence and data science"</span></p> 
+           <p><span class="tok-key">"year"</span>: <span class="tok-str">"3rd Year"</span></p> 
+          <p> <span class="tok-key">"college"</span>: <span class="tok-str">"Prathyusha engineering college"</span></p> 
+          <p><span class="tok-key">"role"</span>: <span class="tok-str">"Full-Stack Developer"</span></p> 
+          <p><span class="tok-key">"stack"</span>: [<span class="tok-str">"React"</span>, <span class="tok-str">"Node"</span>, <span class="tok-str">"Python"</span>]</p>
+         <p><span class="tok-key">"status"</span>: <span class="tok-str">"open to work"</span></p>
+
+      </div>
+    </div>
+    <div class="hero-actions reveal">
+      <a href="#projects" class="btn btn-primary">View Projects</a>
+      <a href="resume.pdf" class="btn btn-outline" download>Download Resume ↓</a>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about">
+    <h2>About Me</h2>
+    <div class="about-content">
+      <div class="about-text reveal">
+        <p>Hello! I'm Monisha J, a full-stack developer who enjoys turning ideas into working software. I specialize in modern technologies like HTML, CSS, JavaScript, and React, alongside a solid foundation in C, C++, and Python.</p>
+        <p>Outside of coding, I enjoy hiking and reading sci-fi novels. Let's collaborate on your next project!</p>
+        <div class="mini-stats">
+          <div class="mini-stat">
+            <span class="mini-stat-num">6+</span>
+            <span class="mini-stat-label">Core Skills</span>
+          </div>
+          <div class="mini-stat">
+            <span class="mini-stat-num">5+</span>
+            <span class="mini-stat-label">Projects Shipped</span>
+          </div>
+          <div class="mini-stat">
+            <span class="mini-stat-num">100%</span>
+            <span class="mini-stat-label">Curiosity Driven</span>
+          </div>
+        </div>
+      </div>
+      <div class="about-image reveal">
+        <div class="image-frame">
+          <img src="moni.jpeg" alt="Portrait of Monisha J">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="skills-grid">
+      <div class="skill-item reveal">
+        <span class="lang-dot" style="--dot:#e34c26"></span>
+        <h3>HTML &amp; CSS</h3>
+        <p>Semantic markup and responsive, accessible layouts.</p>
+      </div>
+      <div class="skill-item reveal">
+        <span class="lang-dot" style="--dot:#f1e05a"></span>
+        <h3>JavaScript</h3>
+        <p>ES6+ fundamentals and component-driven UI with React.</p>
+      </div>
+      <div class="skill-item reveal">
+        <span class="lang-dot" style="--dot:#68a063"></span>
+        <h3>Node.js</h3>
+        <p>Backend development with Express and REST APIs.</p>
+      </div>
+      <div class="skill-item reveal">
+        <span class="lang-dot" style="--dot:#555555"></span>
+        <h3>C Language</h3>
+        <p>Strong foundation in procedural programming and problem-solving.</p>
+      </div>
+      <div class="skill-item reveal">
+        <span class="lang-dot" style="--dot:#f34b7d"></span>
+        <h3>C++ Language</h3>
+        <p>Object-oriented programming and efficient algorithm design.</p>
+      </div>
+      <div class="skill-item reveal">
+        <span class="lang-dot" style="--dot:#3572A5"></span>
+        <h3>Python</h3>
+        <p>Clean, versatile, automation-ready scripting and tooling.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects">
+
+    <h2>Projects</h2>
+    <div class="projects-grid">
+
+      <div class="project-card reveal">
+        <div class="card-bar">
+          <span class="dot dot-red"></span><span class="dot dot-yellow"></span><span class="dot dot-green"></span>
+        </div>
+        <img src="computer-security-with-login-password-padlock_107791-16191.jpg" alt="Password Generator project thumbnail">
+        <div class="project-content">
+          <h3>Password Generator</h3>
+          <p>A program that automatically creates strong and secure passwords using randomized characters, written in Python.</p>
+          <div class="tech-tags">
+            <span class="tag">Python</span><span class="tag">Security</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/Monisha-31/CODSOFT/blob/86c8f9b6b8c34a30de618e35734fc29622bb4590/password%20generator.py" class="link-btn link-btn-outline" target="_blank" rel="noopener">GitHub</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-card reveal">
+        <div class="card-bar">
+          <span class="dot dot-red"></span><span class="dot dot-yellow"></span><span class="dot dot-green"></span>
+        </div>
+        <img src="scholarship.png" alt="Scholarship management system project thumbnail">
+        <div class="project-content">
+          <h3>Scholarship Management System</h3>
+          <p>A web application for managing scholarship applications and selections, built with HTML, CSS, JavaScript, Node.js, and MongoDB.</p>
+          <div class="tech-tags">
+            <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">Node.js</span><span class="tag">MongoDB</span>
+          </div>
+          <div class="project-links">
+            <a href="https://scholarship-management-system-xr02.onrender.com "class="link-btn link-btn-outline" target="_blank" rel="noopener" >Live Demo</a>
+            <a href="https://github.com/Monisha-31/Cloud-Computing/tree/main/sms" class="link-btn link-btn-outline" target="_blank" rel="noopener">GitHub</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-card reveal">
+        <div class="card-bar">
+          <span class="dot dot-red"></span><span class="dot dot-yellow"></span><span class="dot dot-green"></span>
+        </div>
+        <img src="vecteezy_an-illustration-of-a-customer-service-representative-using-a_47782846.jpg" alt="Complaint management system project thumbnail">
+        <div class="project-content">
+          <h3>Complaint Management System</h3>
+          <p>A web application for managing complaint submissions and resolutions, built with HTML, CSS, JavaScript, Node.js, and MongoDB.</p>
+          <div class="tech-tags">
+            <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">Node.js</span><span class="tag">MongoDB</span>
+          </div>
+          <div class="project-links">
+            <a href="https://cloud-computing-qqpy.onrender.com"class="link-btn link-btn-outline" target="_blank" rel="noopener">Live Demo</a>
+            <a href="https://github.com/Monisha-31/Cloud-Computing/tree/main/cms" class="link-btn link-btn-outline" target="_blank" rel="noopener">GitHub</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-card reveal">
+        <div class="card-bar">
+          <span class="dot dot-red"></span><span class="dot dot-yellow"></span><span class="dot dot-green"></span>
+        </div>
+        <img src="program-to-make-a-simple-calculator-1024x512.webp" alt="Simple Calculator project thumbnail">
+        <div class="project-content">
+          <h3>Simple Calculator</h3>
+          <p>A Python program that performs basic arithmetic operations like addition, subtraction, multiplication, and division.</p>
+          <div class="tech-tags">
+            <span class="tag">Python</span><span class="tag">Logic</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/Monisha-31/CODSOFT/blob/86c8f9b6b8c34a30de618e35734fc29622bb4590/simple%20calculator.py" class="link-btn link-btn-outline" target="_blank" rel="noopener">GitHub</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-card reveal">
+        <div class="card-bar">
+          <span class="dot dot-red"></span><span class="dot dot-yellow"></span><span class="dot dot-green"></span>
+        </div>
+        <img src="rock-paper-scissor-interaction.jpg" alt="Rock Paper Scissor game UI">
+        <div class="project-content">
+          <h3>Rock-Paper-Scissors</h3>
+          <p>A Python program that simulates the classic Rock, Paper, Scissors game between the user and the computer.</p>
+          <div class="tech-tags">
+            <span class="tag">Python</span><span class="tag">Game Logic</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/Monisha-31/CODSOFT/blob/86c8f9b6b8c34a30de618e35734fc29622bb4590/rock%20paper%20scissor.py" class="link-btn link-btn-outline" target="_blank" rel="noopener">GitHub</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Resume -->
+  <section id="resume">
+    <h2>Resume</h2>
+    <div class="resume-card reveal">
+      <div class="resume-icon" aria-hidden="true">📄</div>
+      <div class="resume-text">
+        <h3>Monisha_J_Resume.pdf</h3>
+        <p>Get a full overview of my education, skills, and project experience in one place.</p>
+      </div>
+      <a href="resume.pdf" class="btn btn-primary" download>Download PDF ↓</a>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <div class="contact-info reveal">
+      <div class="info-grid">
+        <a class="info-item" href="mailto:monishamoni2030@gmail.com">
+          <span class="info-icon">✉️</span>
+          <span class="info-label">Email</span>
+          <span class="info-value">monishamoni2030@gmail.com</span>
+        </a>
+        <a class="info-item" href="tel:+918248078959">
+          <span class="info-icon">📱</span>
+          <span class="info-label">Phone</span>
+          <span class="info-value">+91 8248078959</span>
+        </a>
+        <a class="info-item" href="https://www.linkedin.com/in/monisha-j-473086355" target="_blank" rel="noopener">
+          <span class="info-icon">💼</span>
+          <span class="info-label">LinkedIn</span>
+          <span class="info-value">monisha-j</span>
+        </a>
+        <a class="info-item" href="https://github.com/Monisha-31" target="_blank" rel="noopener">
+          <span class="info-icon">🖥️</span>
+          <span class="info-label">GitHub</span>
+          <span class="info-value">Monisha-31</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Monisha J. All rights reserved. | <a href="mailto:monishamoni2030@gmail.com">monishamoni2030@gmail.com</a></p>
+  </footer>
+
+  <script>
+    // Mobile nav toggle
+    const menuToggle = document.getElementById('menuToggle');
+    const navLinks = document.getElementById('navLinks');
+    menuToggle.addEventListener('click', () => {
+      const open = navLinks.classList.toggle('open');
+      menuToggle.setAttribute('aria-expanded', open);
+    });
+
+    // Smooth scrolling + close mobile menu + active tab state
+    document.querySelectorAll('a.tab').forEach(tab => {
+      tab.addEventListener('click', function (e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({ behavior: 'smooth' });
+        document.querySelectorAll('a.tab').forEach(t => t.classList.remove('active'));
+        this.classList.add('active');
+        navLinks.classList.remove('open');
+        menuToggle.setAttribute('aria-expanded', false);
+      });
+    });
+
+    // Highlight active tab on scroll
+    const sections = document.querySelectorAll('section[id]');
+    const tabs = document.querySelectorAll('a.tab');
+    const highlightNav = () => {
+      let current = sections[0].id;
+      sections.forEach(sec => {
+        if (window.scrollY >= sec.offsetTop - 120) current = sec.id;
+      });
+      tabs.forEach(t => t.classList.toggle('active', t.getAttribute('href') === '#' + current));
+    };
+    window.addEventListener('scroll', highlightNav);
+
+    // Scroll-reveal animation
+    const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const revealEls = document.querySelectorAll('.reveal');
+    if (prefersReduced) {
+      revealEls.forEach(el => el.classList.add('is-visible'));
+    } else {
+      const io = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-visible');
+            io.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.15 });
+      revealEls.forEach(el => io.observe(el));
+    }
+
+    // Terminal typing effect
+    const typedEl = document.getElementById('typed');
+    const typedOutput = document.getElementById('typedOutput');
+    const fullText = "const developer = {";
+    if (prefersReduced) {
+      typedEl.textContent = fullText;
+      typedOutput.hidden = false;
+    } else {
+      let i = 0;
+      (function type() {
+        if (i <= fullText.length) {
+          typedEl.textContent = fullText.slice(0, i);
+          i++;
+          setTimeout(type, 55);
+        } else {
+          typedOutput.hidden = false;
+        }
+      })();
+    }
+  </script>
+</body>
+</html>
+   
