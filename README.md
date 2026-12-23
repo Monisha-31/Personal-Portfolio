@@ -1,7 +1,8 @@
 # Personal Portfolio – J. Monisha
 
 ## 🌐 Live Website
-[View My Portfolio](YOUR_RENDER_LIVE_LINK)
+[View My Portfolio](https://monishaj-portfolio.onrender.com)
+live link : https://monishaj-portfolio.onrender.com
 
 ## 👩‍💻 About Me
 I am J. Monisha, a 3rd-year B.Tech Artificial Intelligence and Data Science student passionate about web development, programming, and emerging technologies.
